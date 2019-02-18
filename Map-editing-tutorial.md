@@ -29,10 +29,10 @@ In bottom of sprite sheet you can see some tiles with letters. This is spawners.
 
 For now game uses some commands to decide how many items it should spawn. There is some:
 
-* pset_blood=<quantity> Decide how many blood will be on map. By default is _400_.
+* pset_blood=[quantity] Decide how many blood will be on map. By default is _400_.
 
-* pset_trash=<quantity> Decide how many trash will be on map. By default is _100_.
+* pset_trash=[quantity] Decide how many trash will be on map. By default is _100_.
 
 * pset_loadingSkip=[false/true] Skips a loading. If its true then game will doesnt load blood, trash, entities and other objects. By default is _false_.
 
-* pset_shellSpawner=<quantity> Set quantity of shell spawners. Every spawner spawn will spawn _7-14_ shells.
+* pset_shellSpawner=[quantity] Set quantity of shell spawners. Every spawner spawn will spawn _7-14_ shells.
