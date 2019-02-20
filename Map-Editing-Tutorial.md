@@ -32,7 +32,9 @@ In bottom of sprite sheet you can see some tiles with letters. This is spawners.
 You able to turn **every** tile to object. This command is dedicated for this:
 
 ---
-``spawner_objects={{"tile under object ID","x","y","alpha","isCollision[true/false]","isPickable[true,false]"},{"second object etc etc}}``
+```
+spawner_objects={{"tile under object ID","x","y","alpha","isCollision[true/false]","isPickable[true,false]"},{"second object etc etc"}}
+```
 
 ---
 
