@@ -6,10 +6,17 @@ This is a game made and making by indie dev BuoYancY_dabl. Your goal in game - m
 
 Controls in game is pretty simple: arrows to move your player. TIC-80 can launch on different platforms so there is some kind of controls:
 
-* Z keyboard/ A gamepad - Primary Action;
-* X keyboard/ B gamepad - Second Action;
-* A keyboard/ X gamepad - Nothing yet;
-* S keyboard/ Y gamepad - Change Instruments;
+Android:
+* A - Primary Action;
+* B - Secondary Action;
+* X - Nothing yet;
+* Y - Change Instruments;
+
+PC:
+* WASD - Move Character;
+* Left Mouse Button - Primary Action;
+* Right Mouse Button - Secondary Action;
+* Q - Change Instruments;
 
 ### Mop
 
