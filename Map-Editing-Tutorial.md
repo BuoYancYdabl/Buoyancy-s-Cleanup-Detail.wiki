@@ -51,5 +51,5 @@ For now game uses some commands to decide how many items it should spawn. There 
 
 * ``pset_loadingSkip=[false/true]`` Skips a loading. If its true then game will doesnt load blood, trash, entities and other objects. By default is _false_.
 
-* ``pset_shellSpawner=[quantity]`` Set quantity of shell spawners. Every spawner spawn will spawn _7-14_ shells.
+* ``pset_shellSpawner=[quantity]`` Set quantity of shell spawners. Every spawner will spawn _7-14_ shells.
 ---
